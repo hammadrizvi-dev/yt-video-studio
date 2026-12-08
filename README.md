@@ -1,11 +1,20 @@
-# D:\yt-video-studio — Separated YouTube Motion Engine
+# yt-video-studio
 
-Built with Remotion 4, React 19, and TypeScript with strict separation of concerns (`docs/`, `config/`, `assets/`, `engine/`, `components/`, `channels/`, `tools/`, `src/`).
+Automated short and technical explainer video pipeline built with Remotion, React, and TypeScript (docs/, config/, ssets/, engine/, components/, channels/, 	ools/, src/).
 
 ## Quick Commands
-- `npm run dev` — Launch Remotion Studio live preview
-- `npm run lint` — Run Remotion ESLint + TypeScript typecheck
-- `npm run build` — Test Rspack bundle cleanly
-- `npm run check` — Audit all channels, assets, safe zones, and 3s pacing rules
-- `npm run sync-ep -- <epId>` — Sync `D:\Audio` `voice.wav` & `transcript.json` into channel metadata
-- `npm run status` — Inspect unified `D:\Audio` + `D:\yt-video-studio` pipeline state
+
+- 
+pm run dev: Launch Remotion Studio live preview
+- 
+pm run lint: Run ESLint and TypeScript typecheck
+- 
+pm run build: Verify the production bundle cleanly
+- 
+pm run check: Audit channels, assets, safe zones, and pacing rules
+- 
+pm run sync-ep -- <epId>: Sync voiceover audio and transcripts into channel metadata
+- 
+pm run status: Inspect unified audio and studio pipeline state
+
+Built by [Hammad Rizvi](https://github.com/hammadrizvi-dev) | [Portfolio](https://hammadrizvi.tech/) | [Hammadrizvi346@gmail.com](mailto:Hammadrizvi346@gmail.com)
